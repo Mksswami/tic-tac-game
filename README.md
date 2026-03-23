@@ -1,2 +1,2 @@
 # tic-tac-game
-tic tac using html css js 
+tic tac using html css js  
